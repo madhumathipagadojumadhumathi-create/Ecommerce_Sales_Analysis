@@ -1,0 +1,37 @@
+# E-Commerce Sales & Revenue Analysis
+
+## Project Overview
+This project analyzes online retail sales data to understand business performance, revenue trends, customer activity, and top-performing products.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Matplotlib
+- MySQL
+- Microsoft Excel
+
+## Dataset
+Online Retail Dataset containing transaction details such as Invoice Number, Product Description, Quantity, Invoice Date, Unit Price, Customer ID, and Country.
+
+## Data Cleaning
+- Removed duplicate records.
+- Handled missing values.
+- Removed cancelled transactions.
+- Removed invalid quantities and prices.
+- Calculated revenue using Quantity × Unit Price.
+
+## Analysis Performed
+- Total Revenue Analysis
+- Total Orders and Customers
+- Country-wise Revenue
+- Top 10 Products
+- Monthly Revenue Trends
+
+## Key Results
+- Total Revenue: £8,887,208.89
+- Total Orders: 18,532
+- Total Customers: 4,338
+- Highest Revenue Month: November 2011
+
+## Project Outcome
+Created a sales analysis workflow using Python and SQL and developed an Excel dashboard to visualize important business insights.
